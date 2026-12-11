@@ -6,7 +6,7 @@ authors:
   - family-names: Pirinen
     given-names: Erno
     orcid: "https://orcid.org/0009-0006-7538-4661"
-version: "1.0.0"
+version: "1.0.1"
 preferred-citation:
   type: generic
   title: "What the two-electron quantum walk measures: fit-weighting sensitivity, model misfit, and exact-fiber bounds"
@@ -14,5 +14,4 @@ preferred-citation:
     - family-names: Pirinen
       given-names: Erno
       orcid: "https://orcid.org/0009-0006-7538-4661"
-  version: "1.0.0"
-  doi: "10.5281/zenodo.25073774"
+  version: "1.0.1"
