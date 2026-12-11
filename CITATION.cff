@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "To cite the technical Comment accompanying this analysis, use the preferred citation."
+title: "Two-electron quantum walk Comment and reproducibility materials"
+type: software
+authors:
+  - family-names: Pirinen
+    given-names: Erno
+    orcid: "https://orcid.org/0009-0006-7538-4661"
+version: "1.0.0"
+preferred-citation:
+  type: generic
+  title: "What the two-electron quantum walk measures: fit-weighting sensitivity, model misfit, and exact-fiber bounds"
+  authors:
+    - family-names: Pirinen
+      given-names: Erno
+      orcid: "https://orcid.org/0009-0006-7538-4661"
+  version: "1.0.0"
