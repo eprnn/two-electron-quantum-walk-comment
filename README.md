@@ -17,7 +17,7 @@ The published journal Methods were unavailable to the authors of this technical 
 - [two-electron-quantum-walk-companion-v1.0.0.tar.gz](two-electron-quantum-walk-companion-v1.0.0.tar.gz) — numerical source, data, certificates, figures, replay scripts, data attribution and contribution record.
 - [SHA256SUMS](SHA256SUMS) — SHA-256 checksums of the three files.
 
-[GitHub release v1.0.1](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.1) · [Research site](https://ernopirinen.com/research/two-electron-quantum-walk-comment/)
+[GitHub release v1.0.1](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.1) · [Zenodo v1.0.1 edition](https://doi.org/10.5281/zenodo.25084520) · [Research site](https://ernopirinen.com/research/two-electron-quantum-walk-comment/)
 
 The [v1.0.0 edition](https://doi.org/10.5281/zenodo.25073774) archives the original paper and the reproducibility companion cited in the revised manuscript. All editions share the [concept DOI](https://doi.org/10.5281/zenodo.25073773).
 
