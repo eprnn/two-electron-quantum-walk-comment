@@ -16,7 +16,7 @@ The published journal Methods were unavailable to the authors of this technical 
 - [two-electron-quantum-walk-companion-v1.0.0.tar.gz](two-electron-quantum-walk-companion-v1.0.0.tar.gz) — numerical source, data, certificates, figures, replay scripts, data attribution and contribution record.
 - [SHA256SUMS](SHA256SUMS) — SHA-256 checksums of the three files.
 
-Venue: [GitHub release v1.0.0](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.0).
+Venues: [GitHub release v1.0.0](https://github.com/eprnn/two-electron-quantum-walk-comment/releases/tag/v1.0.0) · [Zenodo edition DOI](https://doi.org/10.5281/zenodo.25073774).
 
 After downloading all four files into the same directory, run `sha256sum -c SHA256SUMS` there. The source archive contains its own README with pinned build instructions; the companion archive contains its own README with replay instructions, data attribution and scope of the reproducibility checks.
 
